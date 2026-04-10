@@ -1,0 +1,23 @@
+.contenedor{
+    position:relative;
+    display:flex;
+    gap:10px;
+}
+.contenedor img{
+    width:100%;
+}
+
+.texto{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:black;
+    color:rgb(30, 5, 139);
+    padding:10px;
+    opacity:0;
+}
+
+.contenedor:hover .texto{
+    opacity:1;
+}

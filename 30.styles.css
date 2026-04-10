@@ -1,0 +1,13 @@
+.menu{
+ position:sticky;
+ top:0;
+ width:100%;
+ background:black;
+ padding:15px;
+}
+
+
+.menu a{
+ color:white;
+ margin-top: 70px;
+}

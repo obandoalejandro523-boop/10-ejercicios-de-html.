@@ -1,0 +1,20 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.loader{
+    width:50px;
+    height:50px;
+    border:5px solid rgb(39, 23, 23);
+    border-top:5px solid blue;
+    border-radius:50%;
+    animation:girar 1s linear infinite;
+}
+
+@keyframes girar{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}

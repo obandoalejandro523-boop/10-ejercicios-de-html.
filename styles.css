@@ -1,0 +1,26 @@
+body{
+ margin:0;
+ font-family: Arial;
+}
+
+header, footer{
+ background:rgb(0, 0, 0);
+ color:rgb(3, 19, 241);
+ text-align:center;
+ padding:20px;
+}
+
+.container{
+ display:flex;
+}
+
+aside{
+ width:200px;
+ background:lightgray;
+ padding:20px;
+}
+
+main{
+ flex:1;
+ padding:20px;
+}

@@ -1,0 +1,17 @@
+.contenedor{
+    display:flex;
+}
+
+.box{
+    flex:1;
+    padding:20px;
+    background:rgb(3, 18, 155);
+    text-align:center;
+}
+
+/* Responsive */
+@media (max-width:600px){
+    .contenedor{
+        flex-direction:column;
+    }
+}
